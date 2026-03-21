@@ -1,9 +1,9 @@
-- 👋 Hi, I’m @AlexeyInc
-- 👀 I’m interested in web backend development 
+- 👋 Hi, I’m Alex
+- 👨‍💻 Software engineer focused on payment systems, integrations, and scalable services. Interested in system design, product thinking, and building reliable solutions.
 <!--- - 🌱 I’m currently learning Golang
 - 💞️ I’m looking to collaborate on ...
 --->
-- 📫 How to reach me [Linkedin](https://www.linkedin.com/in/alexeyovs/)
+- 📫 Reach me on [Linkedin](https://www.linkedin.com/in/alexeyovs/)
 
 <!---
 AlexeyInc/AlexeyInc is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
