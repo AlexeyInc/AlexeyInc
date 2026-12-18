@@ -1,9 +1,20 @@
-- 👋 Hi, I’m Alex
-- 👨‍💻 Software engineer focused on payment systems, integrations, and scalable services. Interested in system design, product thinking, and building reliable solutions.
-<!--- - 🌱 I’m currently learning Golang
-- 💞️ I’m looking to collaborate on ...
---->
-- 📫 Reach me on [Linkedin](https://www.linkedin.com/in/alexeyovs/)
+👋 Hi, I’m Alex.
+
+I enjoy expressing creativity through technology and solving meaningful 
+problems — from making everyday life a little easier to tackling complex 
+business challenges as part of a team.
+
+Currently, I'm exploring AI-powered automation, building intelligent 
+systems that make company data and knowledge more accessible.
+
+I also have a soft spot for fintech, having spent years working with 
+payment systems and occasionally exploring the world of crypto. 
+Will crypto be great again? Time will tell.
+
+Ultimately, I enjoy building products that make modern life a little 
+simpler, smoother, and more enjoyable.
+
+📫 Let's connect on [LinkedIn](https://www.linkedin.com/in/alexeyovs/)
 
 <!---
 AlexeyInc/AlexeyInc is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
